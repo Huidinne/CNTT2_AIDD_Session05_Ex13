@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Phương án A – Lưới tuần</title>
+<style>
+  :root { --primary:#b3121b; --border:#e2e4e9; --text:#1f2328; --muted:#59636e; --bg:#f6f8fa;
+          --lv1:#fbe9ea; --lv2:#f3b8bc; --lv3:#b3121b; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; margin:0; padding:24px; background:var(--bg); color:var(--text); }
+  .app { max-width:960px; margin:0 auto; }
+  header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+  h1 { margin:0; font-size:1.5rem; }
+  nav { display:flex; gap:8px; }
+  .nav { border-radius:8px; padding:8px 14px; border:1px solid var(--border); background:#fff; font-size:.95rem; }
+  .nav.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+  .week { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  .week strong { font-size:1.05rem; }
+  .btn2 { border-radius:8px; padding:6px 12px; border:1px solid var(--border); background:#fff; font-size:.9rem; }
+  .sum { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:16px; }
+  .sum div { background:#fff; border:1px solid var(--border); border-radius:12px; padding:12px 16px; }
+  .sum b { display:block; font-size:1.4rem; } .sum span { color:var(--muted); font-size:.88rem; }
+  table { width:100%; border-collapse:separate; border-spacing:0; background:#fff; border:1px solid var(--border); border-radius:12px; overflow:hidden; font-size:.85rem; }
+  th, td { border-bottom:1px solid var(--border); border-right:1px solid var(--border); padding:8px; vertical-align:top; text-align:left; }
+  th { background:#fafbfc; font-weight:600; }
+  tr:last-child td { border-bottom:none; } th:last-child, td:last-child { border-right:none; }
+  .room b { display:block; } .room span { color:var(--muted); font-size:.8rem; }
+  .c0 { background:#fff; color:var(--muted); } .c1 { background:var(--lv1); } .c2 { background:var(--lv2); } .c3 { background:var(--lv3); color:#fff; }
+  .h { font-weight:600; display:block; margin-bottom:4px; }
+  .t { display:block; font-size:.78rem; line-height:1.4; }
+  .week-col b { display:block; font-size:1.05rem; } .week-col span { display:block; color:var(--muted); font-size:.78rem; }
+  .legend { display:flex; gap:16px; margin-top:12px; font-size:.82rem; color:var(--muted); align-items:center; }
+  .legend i { display:inline-block; width:14px; height:14px; border-radius:3px; border:1px solid var(--border); vertical-align:-2px; margin-right:4px; }
+  .note { margin-top:8px; color:var(--muted); font-size:.8rem; }
+</style>
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Tổng quan tuần</h1>
+    <nav><span class="nav">Phòng họp</span><span class="nav">Đặt phòng</span><span class="nav">Lịch của tôi</span><span class="nav active">Tổng quan</span></nav>
+  </header>
+
+  <div class="week"><span class="btn2">‹ Tuần trước</span><strong>Thứ Hai, 14/12 – Thứ Sáu, 18/12</strong><span class="btn2">Tuần sau ›</span></div>
+
+  <div class="sum">
+    <div><b>17</b><span>lịch đã đặt</span></div>
+    <div><b>31%</b><span>giờ phòng đã dùng (46,5 / 150 giờ)</span></div>
+    <div><b>2</b><span>lịch đã hủy (vẫn lưu)</span></div>
+  </div>
+
+  <table>
+    <tr><th>Phòng</th><th>Thứ Hai, 14/12</th><th>Thứ Ba, 15/12</th><th>Thứ Tư, 16/12</th><th>Thứ Năm, 17/12</th><th>Thứ Sáu, 18/12</th><th>Cả tuần</th></tr>
+    <tr>
+      <td class="room"><b>Phòng Sen</b><span>6 người</span></td>
+      <td class="c2"><span class="h">5,5 giờ · 55%</span><span class="t">09:00–10:00</span><span class="t">10:30–12:00</span><span class="t">14:00–17:00</span></td>
+      <td class="c1"><span class="h">1 giờ · 10%</span><span class="t">09:00–10:00</span></td>
+      <td class="c3"><span class="h">8,5 giờ · 85%</span><span class="t">08:00–12:00</span><span class="t">13:00–17:30</span></td>
+      <td class="c0"><span class="h">Trống</span></td>
+      <td class="c1"><span class="h">1 giờ · 10%</span><span class="t">15:00–16:00</span></td>
+      <td class="week-col"><b>32%</b><span>16 / 50 giờ</span><span>1 đã hủy</span></td>
+    </tr>
+    <tr>
+      <td class="room"><b>Phòng Trúc</b><span>10 người</span></td>
+      <td class="c1"><span class="h">1 giờ · 10%</span><span class="t">13:30–14:30</span></td>
+      <td class="c2"><span class="h">6 giờ · 60%</span><span class="t">08:00–11:00</span><span class="t">13:00–16:00</span></td>
+      <td class="c1"><span class="h">2 giờ · 20%</span><span class="t">09:00–11:00</span></td>
+      <td class="c3"><span class="h">9 giờ · 90%</span><span class="t">08:00–12:00</span><span class="t">13:00–18:00</span></td>
+      <td class="c1"><span class="h">2 giờ · 20%</span><span class="t">10:00–12:00</span></td>
+      <td class="week-col"><b>40%</b><span>20 / 50 giờ</span><span>0 đã hủy</span></td>
+    </tr>
+    <tr>
+      <td class="room"><b>Phòng Mai</b><span>20 người</span></td>
+      <td class="c0"><span class="h">Trống</span></td>
+      <td class="c1"><span class="h">1,5 giờ · 15%</span><span class="t">14:00–15:30</span></td>
+      <td class="c0"><span class="h">Trống</span></td>
+      <td class="c1"><span class="h">4 giờ · 40%</span><span class="t">08:00–12:00</span></td>
+      <td class="c1"><span class="h">5 giờ · 50%</span><span class="t">13:00–18:00</span></td>
+      <td class="week-col"><b>21%</b><span>10,5 / 50 giờ</span><span>1 đã hủy</span></td>
+    </tr>
+  </table>
+
+  <div class="legend">
+    <span><i style="background:#fff"></i>Trống</span>
+    <span><i style="background:var(--lv1)"></i>Dưới 50%</span>
+    <span><i style="background:var(--lv2)"></i>50–79%: gần kín</span>
+    <span><i style="background:var(--lv3)"></i>Từ 80%: kín</span>
+  </div>
+  <p class="note">Mockup phương án A, dữ liệu minh họa. Giờ làm việc 08:00–18:00, Thứ Hai đến Thứ Sáu (10 giờ/ngày).</p>
+</main>
+</body>
+</html>

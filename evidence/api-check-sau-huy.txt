@@ -1,0 +1,32 @@
+ĐẠT  400 với "?weekStart=2026-12-15"
+ĐẠT  400 với "?weekStart=abc"
+ĐẠT  400 với "?weekStart=2026-02-30"
+ĐẠT  400 với "(thiếu weekStart)"
+ĐẠT  200 với weekStart=2026-12-14
+ĐẠT  days đủ 5 ngày
+ĐẠT  dayMinutes = 600
+ĐẠT  đủ 3 phòng theo id
+ĐẠT  Phòng Sen: bookedMinutes 0
+ĐẠT  Phòng Sen: bookingCount 0
+ĐẠT  Phòng Sen: cancelledCount 1
+ĐẠT  Phòng Sen: capacityMinutes 3000
+ĐẠT  Phòng Sen: đủ 5 ngày
+ĐẠT  Phòng Sen: lịch còn hiệu lực []
+ĐẠT  Phòng Trúc: bookedMinutes 60
+ĐẠT  Phòng Trúc: bookingCount 1
+ĐẠT  Phòng Trúc: cancelledCount 0
+ĐẠT  Phòng Trúc: capacityMinutes 3000
+ĐẠT  Phòng Trúc: đủ 5 ngày
+ĐẠT  Phòng Trúc: lịch còn hiệu lực [3]
+ĐẠT  Phòng Mai: bookedMinutes 90
+ĐẠT  Phòng Mai: bookingCount 1
+ĐẠT  Phòng Mai: cancelledCount 0
+ĐẠT  Phòng Mai: capacityMinutes 3000
+ĐẠT  Phòng Mai: đủ 5 ngày
+ĐẠT  Phòng Mai: lịch còn hiệu lực [2]
+ĐẠT  totals.bookingCount 2
+ĐẠT  totals.bookedMinutes 150
+ĐẠT  totals.capacityMinutes 9000
+ĐẠT  totals.cancelledCount 1
+
+Tất cả ĐẠT

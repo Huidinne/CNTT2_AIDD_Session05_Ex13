@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Phương án B – Thẻ xếp hạng phòng</title>
+<style>
+  :root { --primary:#b3121b; --border:#e2e4e9; --text:#1f2328; --muted:#59636e; --bg:#f6f8fa; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; margin:0; padding:24px; background:var(--bg); color:var(--text); }
+  .app { max-width:960px; margin:0 auto; }
+  header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+  h1 { margin:0; font-size:1.5rem; }
+  nav { display:flex; gap:8px; }
+  .nav { border-radius:8px; padding:8px 14px; border:1px solid var(--border); background:#fff; font-size:.95rem; }
+  .nav.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+  .week { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  .week strong { font-size:1.05rem; }
+  .btn2 { border-radius:8px; padding:6px 12px; border:1px solid var(--border); background:#fff; font-size:.9rem; }
+  .sum { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:16px; }
+  .sum div { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px; }
+  .sum b { display:block; font-size:1.8rem; } .sum span { color:var(--muted); font-size:.9rem; }
+  .list { display:flex; flex-direction:column; gap:12px; }
+  .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:8px; }
+  .row b { font-size:1.05rem; } .row span { color:var(--muted); font-size:.9rem; }
+  .bar { height:12px; background:#eef0f3; border-radius:6px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--primary); }
+  .meta { margin-top:8px; color:var(--muted); font-size:.85rem; }
+  .note { margin-top:12px; color:var(--muted); font-size:.8rem; }
+</style>
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Tổng quan tuần</h1>
+    <nav><span class="nav">Phòng họp</span><span class="nav">Đặt phòng</span><span class="nav">Lịch của tôi</span><span class="nav active">Tổng quan</span></nav>
+  </header>
+
+  <div class="week"><span class="btn2">‹ Tuần trước</span><strong>Thứ Hai, 14/12 – Thứ Sáu, 18/12</strong><span class="btn2">Tuần sau ›</span></div>
+
+  <div class="sum">
+    <div><b>17</b><span>lịch đã đặt</span></div>
+    <div><b>31%</b><span>giờ phòng đã dùng</span></div>
+    <div><b>2</b><span>lịch đã hủy</span></div>
+  </div>
+
+  <div class="list">
+    <div class="card"><div class="row"><b>Phòng Trúc · 10 người</b><span>40% · 20 / 50 giờ</span></div><div class="bar"><i style="width:40%"></i></div><p class="meta">7 lịch · 0 đã hủy · Bận nhất: Thứ Năm, 17/12</p></div>
+    <div class="card"><div class="row"><b>Phòng Sen · 6 người</b><span>32% · 16 / 50 giờ</span></div><div class="bar"><i style="width:32%"></i></div><p class="meta">7 lịch · 1 đã hủy · Bận nhất: Thứ Tư, 16/12</p></div>
+    <div class="card"><div class="row"><b>Phòng Mai · 20 người</b><span>21% · 10,5 / 50 giờ</span></div><div class="bar"><i style="width:21%"></i></div><p class="meta">3 lịch · 1 đã hủy · Bận nhất: Thứ Sáu, 18/12</p></div>
+  </div>
+  <p class="note">Mockup phương án B, dữ liệu minh họa. Phòng xếp từ bận nhất đến rảnh nhất.</p>
+</main>
+</body>
+</html>
